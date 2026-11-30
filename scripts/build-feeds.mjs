@@ -20,7 +20,7 @@ const get = async (path) => {
 
 // Shopify tags -> shop categories (first match is the main category)
 const CATS = [
-  ['saules', 'Saulės elektrinės', 'saules-elektrines'],
+  ['saules', 'Baterijos ir saulės energija', 'baterijos-ir-saules-energija'],
   ['priedai', 'Generatorių priedai', 'generatoriu-priedai'],
   ['dalys', 'Generatorių dalys', 'generatoriu-dalys'],
   ['stacionarus', 'Stacionarūs generatoriai', 'stacionarus-generatoriai'],
@@ -144,7 +144,7 @@ async function main() {
   console.log(`kaina24.xml: ${items.length} products (${items.filter((i) => i.model).length} with model, ${items.filter((i) => i.ean).length} with EAN)`);
 
   // ---- Google Merchant Center (RSS 2.0, g: namespace) ----
-  const GOOGLE_CAT = (i) => (/Saulės/i.test(i.cat) ? '' : /priedai|dalys/i.test(i.cat) ? '4709' : '1218'); // Generator Accessories / Generators
+  const GOOGLE_CAT = (i) => (/saulės/i.test(i.cat) ? '' : /priedai|dalys/i.test(i.cat) ? '4709' : '1218'); // Generator Accessories / Generators
   const productType = (i) => (i.cats.length ? i.cats.slice(0, 3).join(' > ') : 'Generatoriai');
   const gxml = [
     '<?xml version="1.0" encoding="UTF-8"?>',
