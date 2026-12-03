@@ -1,6 +1,8 @@
 name: Genergy CSV export
 on:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -10,8 +12,14 @@ jobs:
         with:
           node-version: 20
       - run: node scripts/genergy-csv.mjs
-      - uses: actions/upload-artifact@v4
-        with:
-          name: genergy-csv
-          path: out/
-          retention-days: 3
+      - name: Push to exports branch
+        run: |
+          mkdir /tmp/exp && cp out/* /tmp/exp/
+          git config user.name "feed-bot"
+          git config user.email "feed-bot@users.noreply.github.com"
+          git checkout --orphan exports
+          git rm -rq --cached . && git clean -fdq
+          cp /tmp/exp/* .
+          git add genergy-produktai.csv genergy-produktai.json
+          git commit -qm "Genergy CSV export $(date -u +%F)"
+          git push -f origin exports
