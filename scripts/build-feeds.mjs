@@ -35,6 +35,7 @@ function deliveryDays(text) {
   if (m) return `${m[1]}-${m[2]}`;
   if (/Prekė sandėlyje/i.test(text)) return '1-2';
   if (/Pristatymas nuo gruodžio/i.test(text)) return '10-20';
+  if (/Pristatymas nuo sausio/i.test(text)) return '25-40';
   return '5-9';
 }
 
