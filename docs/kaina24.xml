@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <products>
+  <product id="10749759881552">
+    <title><![CDATA[Genergy Cuadro ATS automatinio rezervo įjungimo (ATS) skydas Java, Bali, Borneo generatoriams]]></title>
+    <price>360.00</price>
+    <condition>new</condition>
+    <manufacturer_code><![CDATA[21602]]></manufacturer_code>
+    <manufacturer><![CDATA[Genergy]]></manufacturer>
+    <model><![CDATA[Cuadro ATS automatinio rezervo įjungimo]]></model>
+    <image_url><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/genergy-cuadro-ats-21602.jpg?v=1797500196]]></image_url>
+    <product_url><![CDATA[https://www.servispro.lt/products/genergy-cuadro-ats-automatinio-rezervo-ijungimo-ats-skydas-java-bali-borneo-generatoriams]]></product_url>
+    <category_name><![CDATA[Generatorių priedai]]></category_name>
+    <category_link><![CDATA[https://www.servispro.lt/collections/generatoriu-priedai]]></category_link>
+    <description><![CDATA[Pristatymas per 7–9 darbo dienas. Pristatymo kaina – 7,26 € (6 € + PVM); užsakymams nuo 300 € – nemokamai. Modelis: Cuadro ATS (kodas 21602) Gamintojas: Genergy (Ispanija) Paskirtis: automatinis generatoriaus paleidimas dingus tinklo įtampai Genergy Cuadro ATS – automatinio rezervo įjungimo (ATS) skydas, skirtas Genergy inverteriniams generatoriams Java, Bali ir Borneo (RC-SOL-ATS). Dingus elektros tinklo įtampai, skydas automatiškai paleidžia generatorių ir perjungia namo ar objekto apkrovą į generatorių. Grįžus tinklui, apkrova grąžinama į tinklą, o generatorius sustabdomas – žmogaus įsikišimo nereikia. Savybės Automatinis generatoriaus paleidimas ir sustabdymas pagal tinklo įtampą Automatinis apkrovos perjungimas tarp tinklo ir generatoriaus Būsenos indikatoriai: tinklo įtampa, generatorius, išėjimo įtampa, akumuliatorius, gedimas Sienai tvirtinamas skydas Suderinamumas Genergy Java RC-SOL-ATS (10 500 W) Genergy Bali RC-SOL-ATS (13 000 W) Genergy Borneo RC-SOL-ATS (19 000 W) Skydą prie namo elektros instaliacijos turi prijungti kvalifikuotas elektrikas. Prijungimą ir paleidimą galime atlikti patys – teiraukitės tel. +370 608 84059. Kaina nurodyta su PVM.]]></description>
+    <delivery>
+      <home_delivery><working_days>7-9</working_days><price>0.00</price></home_delivery>
+      <store_pickup><working_days>7-9</working_days><price>0.00</price></store_pickup>
+    </delivery>
+  </product>
   <product id="10747296022864">
     <title><![CDATA[Statybinis elektros skirstytuvas 16 A ant stovo, 6 išvadai (VDD416J)]]></title>
     <price>69.00</price>
