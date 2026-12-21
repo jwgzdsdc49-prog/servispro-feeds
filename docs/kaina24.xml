@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <products>
+  <product id="10712057446736">
+    <title><![CDATA[Honda EG 5500 CL benzininis generatorius 5,5 kW 230 V]]></title>
+    <price>2004.00</price>
+    <condition>new</condition>
+    <manufacturer_code><![CDATA[EG 5500 CL]]></manufacturer_code>
+    <manufacturer><![CDATA[Honda]]></manufacturer>
+    <model><![CDATA[EG 5500 CL]]></model>
+    <image_url><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/f777e324-3b8b-4362-a78d-fd9528fd1856.jpg?v=1795341917]]></image_url>
+    <product_url><![CDATA[https://www.servispro.lt/products/honda-eg-5500-cl-benzininis-generatorius-55-kw-230-v]]></product_url>
+    <category_name><![CDATA[Benzininiai generatoriai]]></category_name>
+    <category_link><![CDATA[https://www.servispro.lt/collections/benzininiai-generatoriai]]></category_link>
+    <description><![CDATA[Honda EG 5500 CL – benzininis elektros generatorius, 5,5 kW maksimalios galios, 230 V. Tinka namų ūkio rezerviniam maitinimui, statyboms, ūkiui ir darbams lauke. Techniniai duomenys Gamintojas: Honda Modelis: EG 5500 CL Kuras: benzinas Maksimali galia: 5,5 kW Nuolatinė galia 230 V: 5 kW Įtampa: 230 V, 50 Hz (1 fazė) Inverteris: ne (AVR įtampos reguliavimas) Paleidimas: rankinis Variklis: Honda GX 390 Darbinis tūris: 389 cm³ Konstrukcija: su rėmu / ant ratų Svoris su pakuote: 98,2 kg Pristatymas per 5–7 darbo dienas. Servispro atlieka generatorių techninę priežiūrą, garantinį ir pogarantinį remontą Kaune bei mobiliuoju servisu visoje Lietuvoje. Kaina nurodyta su PVM.]]></description>
+    <delivery>
+      <home_delivery><working_days>5-7</working_days><price>0.00</price></home_delivery>
+      <store_pickup><working_days>5-7</working_days><price>0.00</price></store_pickup>
+    </delivery>
+  </product>
   <product id="10749759881552">
     <title><![CDATA[Genergy Cuadro ATS automatinio rezervo įjungimo (ATS) skydas Java, Bali, Borneo generatoriams]]></title>
     <price>360.00</price>
@@ -4728,40 +4745,6 @@
       <store_pickup><working_days>5-7</working_days><price>0.00</price></store_pickup>
     </delivery>
   </product>
-  <product id="10712686657872">
-    <title><![CDATA[BlackStone SGB 8500 D-ES FP dyzelinis tylus generatorius 6,3 kW 230/400 V Full-Power + ATS (3 fazių)]]></title>
-    <price>1649.00</price>
-    <condition>new</condition>
-    <manufacturer_code><![CDATA[SGB 8500 D-ES FP]]></manufacturer_code>
-    <manufacturer><![CDATA[BlackStone]]></manufacturer>
-    <model><![CDATA[SGB 8500 D-ES FP]]></model>
-    <image_url><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/c4314724-294d-430e-9f9e-7bba585173f1.jpg?v=1795374503]]></image_url>
-    <product_url><![CDATA[https://www.servispro.lt/products/blackstone-sgb-8500-d-es-fp-dyzelinis-tylus-generatorius-63-kw-230400-v-full-power-ats-3-faziu]]></product_url>
-    <category_name><![CDATA[Dyzeliniai generatoriai]]></category_name>
-    <category_link><![CDATA[https://www.servispro.lt/collections/dyzeliniai-generatoriai]]></category_link>
-    <description><![CDATA[BlackStone SGB 8500 D-ES FP – dyzelinis elektros generatorius su garso izoliaciniu gaubtu, 6,3 kW maksimalios galios, 230/400 V, su automatinio paleidimo (ATS) skydu – nutrūkus tinklo įtampai generatorius pasileidžia pats. Tinka ilgam darbui statybose, ūkyje ir rezerviniam maitinimui. Techniniai duomenys Gamintojas: BlackStone Modelis: SGB 8500 D-ES FP Kuras: dyzelinas Maksimali galia: 6,3 kW Nuolatinė galia 230 V: 5,5 kW Nuolatinė galia 400 V: 6 kW Įtampa: 230 V ir 400 V, 50 Hz (Full-Power – visa galia abiem įtampom) Inverteris: ne (AVR įtampos reguliavimas) Paleidimas: elektrinis ir rankinis Automatinis paleidimas (ATS): taip, ATS skydas komplekte (3 fazių) Tylus: taip, su garso izoliaciniu gaubtu Variklis: D500E Konstrukcija: su rėmu / ant ratų Svoris su pakuote: 186,7 kg Pristatymas per 5–7 darbo dienas. Servispro atlieka generatorių techninę priežiūrą, garantinį ir pogarantinį remontą Kaune bei mobiliuoju servisu visoje Lietuvoje. Kaina nurodyta su PVM.]]></description>
-    <delivery>
-      <home_delivery><working_days>5-7</working_days><price>0.00</price></home_delivery>
-      <store_pickup><working_days>5-7</working_days><price>0.00</price></store_pickup>
-    </delivery>
-  </product>
-  <product id="10712686625104">
-    <title><![CDATA[BlackStone SGB 8500 D-ES FP dyzelinis tylus generatorius 6,3 kW 230/400 V Full-Power + ATS (1 fazės)]]></title>
-    <price>1631.00</price>
-    <condition>new</condition>
-    <manufacturer_code><![CDATA[SGB 8500 D-ES FP]]></manufacturer_code>
-    <manufacturer><![CDATA[BlackStone]]></manufacturer>
-    <model><![CDATA[SGB 8500 D-ES FP]]></model>
-    <image_url><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/df2b9f82-8fda-423a-a4ce-e034e40958d2.jpg?v=1795374502]]></image_url>
-    <product_url><![CDATA[https://www.servispro.lt/products/blackstone-sgb-8500-d-es-fp-dyzelinis-tylus-generatorius-63-kw-230400-v-full-power-ats-1-fazes]]></product_url>
-    <category_name><![CDATA[Dyzeliniai generatoriai]]></category_name>
-    <category_link><![CDATA[https://www.servispro.lt/collections/dyzeliniai-generatoriai]]></category_link>
-    <description><![CDATA[BlackStone SGB 8500 D-ES FP – dyzelinis elektros generatorius su garso izoliaciniu gaubtu, 6,3 kW maksimalios galios, 230/400 V, su automatinio paleidimo (ATS) skydu – nutrūkus tinklo įtampai generatorius pasileidžia pats. Tinka ilgam darbui statybose, ūkyje ir rezerviniam maitinimui. Techniniai duomenys Gamintojas: BlackStone Modelis: SGB 8500 D-ES FP Kuras: dyzelinas Maksimali galia: 6,3 kW Nuolatinė galia 230 V: 5,5 kW Nuolatinė galia 400 V: 6 kW Įtampa: 230 V ir 400 V, 50 Hz (Full-Power – visa galia abiem įtampom) Inverteris: ne (AVR įtampos reguliavimas) Paleidimas: elektrinis ir rankinis Automatinis paleidimas (ATS): taip, ATS skydas komplekte (1 fazės) Tylus: taip, su garso izoliaciniu gaubtu Variklis: D500E Konstrukcija: su rėmu / ant ratų Svoris su pakuote: 187,7 kg Pristatymas per 5–7 darbo dienas. Servispro atlieka generatorių techninę priežiūrą, garantinį ir pogarantinį remontą Kaune bei mobiliuoju servisu visoje Lietuvoje. Kaina nurodyta su PVM.]]></description>
-    <delivery>
-      <home_delivery><working_days>5-7</working_days><price>0.00</price></home_delivery>
-      <store_pickup><working_days>5-7</working_days><price>0.00</price></store_pickup>
-    </delivery>
-  </product>
   <product id="10712686592336">
     <title><![CDATA[AGT 7201 HSB benzininis generatorius 6,1 kW 230 V]]></title>
     <price>1618.00</price>
@@ -4913,23 +4896,6 @@
     <category_name><![CDATA[Dyzeliniai generatoriai]]></category_name>
     <category_link><![CDATA[https://www.servispro.lt/collections/dyzeliniai-generatoriai]]></category_link>
     <description><![CDATA[BlackStone SGB 8500 D-ES – dyzelinis elektros generatorius su garso izoliaciniu gaubtu, 6,3 kW maksimalios galios, 230 V, su automatinio paleidimo (ATS) skydu – nutrūkus tinklo įtampai generatorius pasileidžia pats. Tinka ilgam darbui statybose, ūkyje ir rezerviniam maitinimui. Techniniai duomenys Gamintojas: BlackStone Modelis: SGB 8500 D-ES Kuras: dyzelinas Maksimali galia: 6,3 kW Nuolatinė galia 230 V: 6 kW Įtampa: 230 V, 50 Hz (1 fazė) Inverteris: ne (AVR įtampos reguliavimas) Paleidimas: elektrinis ir rankinis Automatinis paleidimas (ATS): taip, ATS skydas komplekte Tylus: taip, su garso izoliaciniu gaubtu Variklis: D500E Konstrukcija: su rėmu / ant ratų Svoris su pakuote: 184,7 kg Pristatymas per 5–7 darbo dienas. Servispro atlieka generatorių techninę priežiūrą, garantinį ir pogarantinį remontą Kaune bei mobiliuoju servisu visoje Lietuvoje. Kaina nurodyta su PVM.]]></description>
-    <delivery>
-      <home_delivery><working_days>5-7</working_days><price>0.00</price></home_delivery>
-      <store_pickup><working_days>5-7</working_days><price>0.00</price></store_pickup>
-    </delivery>
-  </product>
-  <product id="10712686199120">
-    <title><![CDATA[BlackStone SGB 8500 D-ES FP dyzelinis tylus generatorius 6,3 kW 230/400 V Full-Power]]></title>
-    <price>1504.00</price>
-    <condition>new</condition>
-    <manufacturer_code><![CDATA[SGB 8500 D-ES FP]]></manufacturer_code>
-    <manufacturer><![CDATA[BlackStone]]></manufacturer>
-    <model><![CDATA[SGB 8500 D-ES FP]]></model>
-    <image_url><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/f4a8cb2b-c2ff-4f05-94fb-f588a65a93a2.jpg?v=1795374492]]></image_url>
-    <product_url><![CDATA[https://www.servispro.lt/products/blackstone-sgb-8500-d-es-fp-dyzelinis-tylus-generatorius-63-kw-230400-v-full-power]]></product_url>
-    <category_name><![CDATA[Dyzeliniai generatoriai]]></category_name>
-    <category_link><![CDATA[https://www.servispro.lt/collections/dyzeliniai-generatoriai]]></category_link>
-    <description><![CDATA[BlackStone SGB 8500 D-ES FP – dyzelinis elektros generatorius su garso izoliaciniu gaubtu, 6,3 kW maksimalios galios, 230/400 V. Tinka ilgam darbui statybose, ūkyje ir rezerviniam maitinimui. Techniniai duomenys Gamintojas: BlackStone Modelis: SGB 8500 D-ES FP Kuras: dyzelinas Maksimali galia: 6,3 kW Nuolatinė galia 230 V: 5,5 kW Nuolatinė galia 400 V: 6 kW Įtampa: 230 V ir 400 V, 50 Hz (Full-Power – visa galia abiem įtampom) Inverteris: ne (AVR įtampos reguliavimas) Paleidimas: elektrinis ir rankinis Tylus: taip, su garso izoliaciniu gaubtu Variklis: D500E Konstrukcija: su rėmu / ant ratų Svoris su pakuote: 180,7 kg Pristatymas per 5–7 darbo dienas. Servispro atlieka generatorių techninę priežiūrą, garantinį ir pogarantinį remontą Kaune bei mobiliuoju servisu visoje Lietuvoje. Kaina nurodyta su PVM.]]></description>
     <delivery>
       <home_delivery><working_days>5-7</working_days><price>0.00</price></home_delivery>
       <store_pickup><working_days>5-7</working_days><price>0.00</price></store_pickup>
@@ -6031,7 +5997,7 @@
   </product>
   <product id="10712681840976">
     <title><![CDATA[BullMach AMBRA 12000 E benzininis generatorius 8,5 kW 230 V + ATS]]></title>
-    <price>925.00</price>
+    <price>926.00</price>
     <condition>new</condition>
     <manufacturer_code><![CDATA[AMBRA 12000 E]]></manufacturer_code>
     <manufacturer><![CDATA[BullMach]]></manufacturer>
@@ -6537,23 +6503,6 @@
     <category_name><![CDATA[Benzininiai generatoriai]]></category_name>
     <category_link><![CDATA[https://www.servispro.lt/collections/benzininiai-generatoriai]]></category_link>
     <description><![CDATA[BlackStone BG 7550-X ES – benzininis elektros generatorius, 5,4 kW maksimalios galios, 230 V, su automatinio paleidimo (ATS) skydu – nutrūkus tinklo įtampai generatorius pasileidžia pats. Tinka namų ūkio rezerviniam maitinimui, statyboms, ūkiui ir darbams lauke. Techniniai duomenys Gamintojas: BlackStone Modelis: BG 7550-X ES Kuras: benzinas Maksimali galia: 5,4 kW Nuolatinė galia 230 V: 5 kW Įtampa: 230 V, 50 Hz (1 fazė) Inverteris: ne (AVR įtampos reguliavimas) Paleidimas: elektrinis ir rankinis Automatinis paleidimas (ATS): taip, ATS skydas komplekte Variklis: Ducar DH420 Darbinis tūris: 420 cm³ Konstrukcija: su rėmu / ant ratų Svoris su pakuote: 97 kg Pristatymas per 5–7 darbo dienas. Servispro atlieka generatorių techninę priežiūrą, garantinį ir pogarantinį remontą Kaune bei mobiliuoju servisu visoje Lietuvoje. Kaina nurodyta su PVM.]]></description>
-    <delivery>
-      <home_delivery><working_days>5-7</working_days><price>0.00</price></home_delivery>
-      <store_pickup><working_days>5-7</working_days><price>0.00</price></store_pickup>
-    </delivery>
-  </product>
-  <product id="10712679317840">
-    <title><![CDATA[Mosa GE 1800 BMI inverterinis benzininis generatorius 2 kW 230 V]]></title>
-    <price>744.00</price>
-    <condition>new</condition>
-    <manufacturer_code><![CDATA[CK800B11]]></manufacturer_code>
-    <manufacturer><![CDATA[Mosa]]></manufacturer>
-    <model><![CDATA[GE 1800 BMI]]></model>
-    <image_url><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/4cd295aa-d88c-4628-bc66-beff5a13be01.jpg?v=1795374393]]></image_url>
-    <product_url><![CDATA[https://www.servispro.lt/products/mosa-ge-1800-bmi-inverterinis-benzininis-generatorius-2-kw-230-v]]></product_url>
-    <category_name><![CDATA[Inverteriniai generatoriai]]></category_name>
-    <category_link><![CDATA[https://www.servispro.lt/collections/inverteriniai-generatoriai]]></category_link>
-    <description><![CDATA[Mosa GE 1800 BMI – inverterinis benzininis elektros generatorius su garso izoliaciniu gaubtu, 2 kW maksimalios galios, 230 V. Tinka jautriai elektronikai, namams, kemperiams ir laisvalaikiui. Techniniai duomenys Gamintojas: Mosa Modelis: CK800B11 Kuras: benzinas Maksimali galia: 2 kW Nuolatinė galia 230 V: 1,8 kW Įtampa: 230 V, 50 Hz (1 fazė) Inverteris: taip – stabili „švari“ srovė jautriai elektronikai Paleidimas: rankinis Tylus: taip, su garso izoliaciniu gaubtu Variklis: gamintojo variklis Darbinis tūris: 79,7 cm³ Konstrukcija: nešiojamas Svoris su pakuote: 27 kg Pristatymas per 5–7 darbo dienas. Servispro atlieka generatorių techninę priežiūrą, garantinį ir pogarantinį remontą Kaune bei mobiliuoju servisu visoje Lietuvoje. Kaina nurodyta su PVM.]]></description>
     <delivery>
       <home_delivery><working_days>5-7</working_days><price>0.00</price></home_delivery>
       <store_pickup><working_days>5-7</working_days><price>0.00</price></store_pickup>
@@ -7282,7 +7231,7 @@
   </product>
   <product id="10712675418448">
     <title><![CDATA[GeoTech Pro iGGP5000 inverterinis benzininis generatorius 4 kW 230 V]]></title>
-    <price>440.00</price>
+    <price>441.00</price>
     <condition>new</condition>
     <manufacturer_code><![CDATA[iGGP5000]]></manufacturer_code>
     <manufacturer><![CDATA[GeoTech]]></manufacturer>
