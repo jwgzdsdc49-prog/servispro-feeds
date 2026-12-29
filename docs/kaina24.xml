@@ -2195,29 +2195,6 @@
       <store_pickup><working_days>3-4</working_days><price>0.00</price></store_pickup>
     </delivery>
   </product>
-  <product id="10712687903056">
-    <title><![CDATA[Könner & Söhnen KS 9300DE-1/3 ATSR (Euro V) dyzelinis generatorius 6,5 kW 230/400 V]]></title>
-    <price>2159.00</price>
-    <condition>new</condition>
-    <ean_code>4260405365210</ean_code>
-    <manufacturer_code><![CDATA[KS 9300DE-1/3 ATSR (Euro V)]]></manufacturer_code>
-    <manufacturer><![CDATA[Könner & Söhnen]]></manufacturer>
-    <model><![CDATA[KS 9300DE-1/3 ATSR]]></model>
-    <image_url><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/db9cf863-2551-428f-b8a3-b0b23e5a0df7.jpg?v=1795374533]]></image_url>
-    <additional_images>
-      <image><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/11f868de-ae8c-4e94-b42a-ce2cd9dd500c.jpg?v=1795374533]]></image>
-      <image><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/26de81b4-25a7-4edf-b76c-9f7f9a915e37.jpg?v=1795374533]]></image>
-      <image><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/6f5ab1db-ee23-4830-8557-754bef2396fe.jpg?v=1795374533]]></image>
-    </additional_images>
-    <product_url><![CDATA[https://www.servispro.lt/products/konner-and-sohnen-ks-9300de-1-3-atsr-euro-v-dyzelinis-generatorius-6-5-kw-230-400-v]]></product_url>
-    <category_name><![CDATA[Dyzeliniai generatoriai]]></category_name>
-    <category_link><![CDATA[https://www.servispro.lt/collections/dyzeliniai-generatoriai]]></category_link>
-    <description><![CDATA[Pristatymas per 3–4 darbo dienas. Modelis: KS 9300DE-1/3 ATSR (Euro V) Gamintojas: Könner &amp; Söhnen (Vokietija) Paskirtis: namų ūkio rezervinis maitinimas, statybos, ūkis, darbai lauke Könner &amp; Söhnen KS 9300DE-1/3 ATSR (Euro V) – dyzelinis generatorius triukšmą slopinančiame gaubte su „Heavy Duty“ didelio resurso varikliu ir AVR įtampos stabilizavimu. Paruoštas automatinio rezervo įjungimui (ATS jungtis). Tiekia ir 230 V (1 fazė), ir 400 V (3 fazės) įtampą. Variklis atitinka EURO V emisijų reikalavimus. Techniniai duomenys Įtampa: 230 V / 400 V, 50 Hz Galia (maks. / nominali) 230 V: 6,5 / 6,0 kW Galia (maks. / nominali) 400 V: 7,5 / 7,0 kW Lizdai: 1 × CEE 230 V 32 A, 1 × CEE 400 V 16 A Kuras: dyzelinas Kuro bako talpa: 15 l Darbo laikas esant 50 % apkrovai: ~8,3 val. Triukšmo lygis (7 m): 66 dB Variklis: KS 520HD-V, 498 cm³ Paleidimas: elektrinis Įtampos reguliavimas: AVR Matmenys: 920 × 580 × 860 mm Svoris: 168 kg Kaina nurodyta su PVM.]]></description>
-    <delivery>
-      <home_delivery><working_days>3-4</working_days><price>0.00</price></home_delivery>
-      <store_pickup><working_days>3-4</working_days><price>0.00</price></store_pickup>
-    </delivery>
-  </product>
   <product id="10712687149392">
     <title><![CDATA[Könner & Söhnen KS 8100iEG dujinis-benzininis inverterinis generatorius 8,5 kW]]></title>
     <price>1639.00</price>
@@ -5619,6 +5596,30 @@
       <store_pickup><working_days>5-7</working_days><price>0.00</price></store_pickup>
     </delivery>
   </product>
+  <product id="10712684560720">
+    <title><![CDATA[Könner & Söhnen KS 10000E benzininis generatorius 8,0 kW]]></title>
+    <price>1029.00</price>
+    <condition>new</condition>
+    <ean_code>4260405361168</ean_code>
+    <manufacturer_code><![CDATA[KS 10000E]]></manufacturer_code>
+    <manufacturer><![CDATA[Könner & Söhnen]]></manufacturer>
+    <model><![CDATA[KS 10000E]]></model>
+    <image_url><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/4859f651-97e9-4f47-9234-28dc2325a576.jpg?v=1795374457]]></image_url>
+    <additional_images>
+      <image><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/68f965f7-a244-4bb8-b4ef-9db024e5d178.jpg?v=1795374457]]></image>
+      <image><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/11494637-f036-4d98-856b-bff27b0e3f5c.jpg?v=1795374457]]></image>
+      <image><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/b15ce6e0-1f96-43db-9e06-356ad8c65a5c.jpg?v=1795374457]]></image>
+      <image><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/aa7ff1f6-845e-46ac-b7cf-d350991404e2.jpg?v=1795374457]]></image>
+    </additional_images>
+    <product_url><![CDATA[https://www.servispro.lt/products/konner-and-sohnen-ks-10000e-benzininis-generatorius-8-0-kw]]></product_url>
+    <category_name><![CDATA[Benzininiai generatoriai]]></category_name>
+    <category_link><![CDATA[https://www.servispro.lt/collections/benzininiai-generatoriai]]></category_link>
+    <description><![CDATA[Pristatymas per 3–4 darbo dienas. Modelis: KS 10000E Gamintojas: Könner &amp; Söhnen (Vokietija) Paskirtis: namų ūkio rezervinis maitinimas, statybos, ūkis, darbai lauke Könner &amp; Söhnen KS 10000E – benzininis generatorius. Garantinį ir pogarantinį servisą atliekame patys – dirbtuvėse Kaune arba mobiliu servisu visoje Lietuvoje. Ratukai: galima komplektuoti su transportavimo komplektu KS 10 KIT (ratukai, rankenos ir atraminės kojelės) – užsakomas atskirai. Techniniai duomenys Įtampa: 230 V, 50 Hz Galia (maks. / nominali): 8,0 / 7,5 kW Kuras: benzinas Kuro bako talpa: 25 l Darbo laikas esant 50 % apkrovai: ~15 val. Triukšmo lygis Lpa (7 m) / Lwa: 71/96 dB Variklio darbinis tūris: 440 cm³ Paleidimas: rankinis/elektrinis Matmenys: 680 × 545 × 550 mm Svoris: 85,5 kg Kaina nurodyta su PVM.]]></description>
+    <delivery>
+      <home_delivery><working_days>3-4</working_days><price>0.00</price></home_delivery>
+      <store_pickup><working_days>3-4</working_days><price>0.00</price></store_pickup>
+    </delivery>
+  </product>
   <product id="10712684495184">
     <title><![CDATA[Könner & Söhnen KS 7000E-3 ATS benzininis generatorius 5,5 kW 230/400 V]]></title>
     <price>1029.00</price>
@@ -7567,24 +7568,6 @@
     <delivery>
       <home_delivery><working_days>5-7</working_days><price>0.00</price></home_delivery>
       <store_pickup><working_days>5-7</working_days><price>0.00</price></store_pickup>
-    </delivery>
-  </product>
-  <product id="10712674337104">
-    <title><![CDATA[Könner & Söhnen KS ATS 4/63HD automatinis perjungimo jungiklis (ARĮ)]]></title>
-    <price>268.00</price>
-    <condition>new</condition>
-    <ean_code>4260405362455</ean_code>
-    <manufacturer_code><![CDATA[KS ATS 4/63HD]]></manufacturer_code>
-    <manufacturer><![CDATA[Könner & Söhnen]]></manufacturer>
-    <model><![CDATA[KS ATS 4/63HD]]></model>
-    <image_url><![CDATA[https://cdn.shopify.com/s/files/1/0928/1008/4688/files/1b4ecbcd-d2ab-4917-9273-1444e413e313.jpg?v=1795374323]]></image_url>
-    <product_url><![CDATA[https://www.servispro.lt/products/konner-and-sohnen-ks-ats-4-63hd-automatinis-perjungimo-jungiklis-ari]]></product_url>
-    <category_name><![CDATA[Generatorių priedai]]></category_name>
-    <category_link><![CDATA[https://www.servispro.lt/collections/generatoriu-priedai]]></category_link>
-    <description><![CDATA[Pristatymas per 3–4 darbo dienas. Modelis: KS ATS 4/63HD Gamintojas: Könner &amp; Söhnen (Vokietija) Paskirtis: automatinis generatoriaus paleidimas ir apkrovos perjungimas dingus tinklo elektrai Könner &amp; Söhnen KS ATS 4/63HD – automatinis perjungimo jungiklis (ARĮ), užtikrinantis nepertraukiamą elektros tiekimą. Dingus tinklo įtampai, ATS pats paleidžia generatorių ir perjungia apkrovą, o grįžus elektrai – grąžina maitinimą į tinklą ir sustabdo generatorių. Techniniai duomenys Įtampa: 230 V / 400 V Maksimali galia: 28 kW Vardinė srovė: 63 A Paleidimas: automatinis Suderinamumas Pagal gamintoją tinka vieno cilindro K&amp;S dyzeliniams generatoriams su „ATSR“ žymėjimu ir universalia 6 kontaktų ATS jungtimi – pvz. KS 8100HDE-1/3 ATSR, KS 9100HDE-1/3 ATSR, KS 9200HDES-1/3 ATSR, KS 9300DE-1/3 ATSR. Kaina nurodyta su PVM.]]></description>
-    <delivery>
-      <home_delivery><working_days>3-4</working_days><price>0.00</price></home_delivery>
-      <store_pickup><working_days>3-4</working_days><price>0.00</price></store_pickup>
     </delivery>
   </product>
   <product id="10712674009424">
